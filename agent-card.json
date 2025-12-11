@@ -1,9 +1,10 @@
 {
   "name": "Dropxtor AI Agent",
   "description": "Agent IA visuel avec style glitch, badge dropxtor ai.",
-  "image": "https://mon-domaine.com/images/avatar.png",
+  "image": "https://i.postimg.cc/qRSgwSH0/xray-army-edited.png",
   "attributes": [
     { "trait_type": "Style", "value": "Glitch" },
     { "trait_type": "Badge", "value": "dropxtor ai" }
   ]
 }
+
